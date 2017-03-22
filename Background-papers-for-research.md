@@ -18,3 +18,4 @@
 |Educational data mining: A survey and a data mining-based analysis of recent works|Peña-Ayala |http://romisatriawahono.net/lecture/rm/survey/machine%20learning/Ayala%20-%20Educational%20Data%20Mining%20-%202014.pdf ||
 |A Study on Feature Selection Techniques in Educational Data Mining |Ramaswami, Bhaskaran|https://arxiv.org/pdf/0912.3924.pdf||
 |Data mining in course management systems: Moodle case study and tutorial|Romero, Ventura, Garcia|http://research.moodle.net/95/1/Romero%20(2008)%20Data%20mining%20in%20course%20management%20systems-%20Moodle%20case%20study%20and%20tutorial.pdf||
+|Data Mining Algorithms to Classify Students |Romero, Ventura, Espejo, Hervas| http://www.educationaldatamining.org/conferences/index.php/EDM/2008/paper/download/756/722 ||
